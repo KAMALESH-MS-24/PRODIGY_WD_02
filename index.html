@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Apple Watch Stopwatch</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="title">⏱ Apple Watch Stopwatch</h1>
+
+<div class="container">
+
+    <div class="ring">
+        <div class="inner-circle">
+            <div id="display">00:00:00.00</div>
+        </div>
+    </div>
+
+    <div class="buttons">
+
+        <button onclick="startStop()" id="startBtn">
+            <i class="fa-solid fa-play"></i>
+        </button>
+
+        <button onclick="resetAsk()">
+            <i class="fa-solid fa-rotate-right"></i>
+        </button>
+
+        <button onclick="addLap()">
+            <i class="fa-solid fa-flag"></i>
+        </button>
+
+        <button onclick="clearLaps()">
+            <i class="fa-solid fa-trash"></i>
+        </button>
+
+    </div>
+
+    <div class="laps">
+        <h3>🏁 Lap Records</h3>
+        <ul id="lapList"></ul>
+    </div>
+
+</div>
+
+<!-- RESET POPUP -->
+<div id="popup" class="popup">
+    <div class="box">
+        <p>Reset timer & laps?</p>
+        <button onclick="confirmReset(true)">Yes</button>
+        <button onclick="confirmReset(false)">No</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
